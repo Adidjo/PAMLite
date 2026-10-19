@@ -59,7 +59,23 @@ cd /opt/guacamole && sudo docker compose restart guacamole
 
 # Firewall Regel
 
+#### Virtual IP (Policy & Objects → Virtual IPs → Create New):
 
+- Name: VIP_Guacamole
+- Interface: WAN (port5)
+- External IP address: 130.82.229.5
+- Mapped IP address: 192.168.10.20
+- Port Forwarding: ein, Protocol TCP, External service port 8080, Map to port 8080
+
+#### Policy (wie in der letzten Nachricht):
+
+- Incoming WAN (port5) → Outgoing VLAN10
+- Source: Servernetz
+- Destination: VIP_Guacamole
+- Service: Guacamole-8080
+- ACCEPT, NAT aus, Log All Sessions
+
+Aufruf aus dem Servernetz: http://130.82.229.5:8080
 
 
 

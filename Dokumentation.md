@@ -78,17 +78,3 @@ cd /opt/guacamole && sudo docker compose restart guacamole
 Aufruf aus dem Servernetz: http://130.82.229.5:8080
 
 
-
-
-
-
-
-
-```shell
-
-````
-
-
-```shell
-
-````

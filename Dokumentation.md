@@ -52,6 +52,10 @@ sudo mv ~/pamlite-branding.jar /opt/guacamole/home/extensions/
 sudo chmod 644 /opt/guacamole/home/extensions/pamlite-branding.jar
 cd /opt/guacamole && sudo docker compose restart guacamole
 ````
+<img width="425" height="457" alt="image" src="https://github.com/user-attachments/assets/c418b6b9-9e7b-47e6-beaf-8cfb68c5fdba" />
+
+
+
 
 # Firewall Regel
 

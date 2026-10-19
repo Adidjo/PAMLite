@@ -41,15 +41,17 @@ sudo cat /root/guacamole-zugangsdaten.txt
 ## Login Design
 10. Datei in die Dowonloads laden: ,,pamlite-branding.jar''
 
-11. Nun 
+11. Nun auf dem eigenen Rechner 
 ```cmd
 scp pamlite-branding.jar sysadmin@192.168.10.20:
 ssh sysadmin@192.168.10.20
+````
+12. Nun auf Ubuntu
+```shell
 sudo mv ~/pamlite-branding.jar /opt/guacamole/home/extensions/
 sudo chmod 644 /opt/guacamole/home/extensions/pamlite-branding.jar
 cd /opt/guacamole && sudo docker compose restart guacamole
 ````
-
 
 # Firewall Regel
 

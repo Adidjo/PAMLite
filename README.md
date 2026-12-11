@@ -54,21 +54,8 @@ pamlite macht aus Apache Guacamole ein schlankes Gateway für privilegierte Zugr
 
 ## Architektur
 
-```
- Browser (Admin-PC)
-        │  HTTP :8080  (Firewall: nur aus dem Servernetz)
-        ▼
-┌───────────────────────────── pamlite-Server (Ubuntu + Docker) ─────────────────────────────┐
-│                                                                                            │
-│   guacamole (Weboberfläche)  ──►  guacd (RDP-Proxy)  ──►  Aufzeichnungen /opt/guacamole/   │
-│            │                                                         recordings            │
-│            ▼                                                                               │
-│   postgres (Benutzer, Verbindungen, Verlauf, MFA)                                          │
-└────────────────────────────────────────────┬───────────────────────────────────────────────┘
-                                             │  RDP :3389  (Windows-Firewall: nur vom Gateway)
-                                             ▼
-                                   Windows-Zielserver
-```
+<img width="1495" height="668" alt="image" src="https://github.com/user-attachments/assets/20c0a08b-a470-4279-9738-8d2233102521" />
+
 
 ## Schnellstart
 

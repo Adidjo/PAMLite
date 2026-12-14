@@ -122,6 +122,3 @@ pamlite/
 | Betriebssystem | Ubuntu Server 24.04 LTS (getestet auch auf 26.04) |
 | Laufzeit | Docker mit Compose v2 |
 
-## Team
-
-Projekt **pamlite**, entwickelt von Till Schmuki und Adrijan Djordjevic.

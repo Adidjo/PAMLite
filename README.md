@@ -54,8 +54,7 @@ pamlite macht aus Apache Guacamole ein schlankes Gateway für privilegierte Zugr
 
 ## Architektur
 
-<img width="1392" height="718" alt="Allgemein" src="https://github.com/user-attachments/assets/b31933cc-1362-4ff5-9336-3d22fd07d49f" />
-
+<img width="3000" height="860" alt="Architektur-Guacamole" src="https://github.com/user-attachments/assets/713c5266-6e8f-43fa-95a6-11c107da4545" />
 
 
 ## Schnellstart
